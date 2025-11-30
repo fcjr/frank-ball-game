@@ -1,0 +1,15 @@
+{
+  "name": "frank-ball-game",
+  "display_name": "Frank's Ball Game",
+  "description": "Test ball game",
+  "visibility": "public",
+  "authors": {
+    "display_name": "Frank Chiarulli Jr."
+  },
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
